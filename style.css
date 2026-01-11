@@ -1,0 +1,28 @@
+#grid-container {
+    display: flex;
+    flex-direction: column; /* stacks rows vertically */
+    width: 640px;
+    margin: 30px auto; /* centering the container */
+}
+
+#custom-button {
+    display: block;
+    width: 150px;
+    margin: 10px auto;
+}
+
+#randomize-button {
+    display: block;
+    width: 150px;
+    margin: 10px auto;
+}
+.row {
+    display: flex; /* each rows are a flexbox of grid boxes */
+    flex: 1; /* equal growth of rows */
+}
+
+.grid-square {
+    flex: 1; /* default/equal growth */
+    aspect-ratio: 1 / 1; /* make each grid a square */
+    border: 1px solid #ccc;
+}
